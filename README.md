@@ -1,5 +1,5 @@
 <div align="center">
-    <video width=300 src="./assets/main.mp4" autoplay loop muted></video>  
+    <img width="300" src="./assets/main.gif" alt="Profile Intro">  
     <br/>
     <br/>
     <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Red+Hat+Display&weight=900&size=30&pause=1000&color=8861F7&center=true&vCenter=true&width=435&lines=Greetings+from+Hamza!;Hope+you+all+are+doing+well." alt="Typing SVG" /></a>
